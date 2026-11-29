@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "timewarp:block/rune_core_flow"
+    },
+    "active=true": {
+      "model": "timewarp:block/rune_core_flow_active"
+    }
+  }
+}

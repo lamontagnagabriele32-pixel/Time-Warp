@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "timewarp:temporalite_block"
+  },
+  "result": "timewarp:temporalite",
+  "count": 9
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "timewarp:void_stone"
+    }
+  },
+  "result": {
+    "item": "timewarp:void_stone_stairs",
+    "count": 4
+  }
+}

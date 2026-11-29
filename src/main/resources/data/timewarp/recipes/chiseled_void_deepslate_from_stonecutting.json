@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "timewarp:void_deepslate_tiles"
+  },
+  "result": "timewarp:chiseled_void_deepslate",
+  "count": 1
+}

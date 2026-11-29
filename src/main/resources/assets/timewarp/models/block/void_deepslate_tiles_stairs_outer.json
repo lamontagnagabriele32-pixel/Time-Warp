@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "timewarp:block/void_deepslate_tiles",
+    "top": "timewarp:block/void_deepslate_tiles",
+    "side": "timewarp:block/void_deepslate_tiles"
+  }
+}

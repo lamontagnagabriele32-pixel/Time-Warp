@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "charged=false": { "model": "timewarp:block/temporal_energy_cell" },
+    "charged=true": { "model": "timewarp:block/temporal_energy_cell_active" }
+  }
+}

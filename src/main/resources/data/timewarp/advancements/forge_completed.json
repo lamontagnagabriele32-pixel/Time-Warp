@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "timewarp:temporal_forge"
+    },
+    "title": {
+      "translate": "advancement.timewarp.forge_completed.title"
+    },
+    "description": {
+      "translate": "advancement.timewarp.forge_completed.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "timewarp:forge_completed"
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ],
+  "parent": "timewarp:get_temporalite"
+}

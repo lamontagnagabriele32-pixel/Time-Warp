@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VVV",
+    "VTV",
+    "VVV"
+  ],
+  "key": {
+    "V": { "item": "timewarp:chiseled_void_deepslate" },
+    "T": { "item": "timewarp:temporal_rune" }
+  },
+  "result": { "item": "timewarp:ancient_hologram_projector", "count": 1 }
+}

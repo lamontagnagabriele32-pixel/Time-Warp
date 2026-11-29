@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "V V",
+    " T ",
+    "V V"
+  ],
+  "key": {
+    "V": {
+      "item": "timewarp:chiseled_void_deepslate"
+    },
+    "T": {
+      "item": "timewarp:temporalite"
+    }
+  },
+  "result": {
+    "item": "timewarp:rune_core_convergence",
+    "count": 1
+  }
+}

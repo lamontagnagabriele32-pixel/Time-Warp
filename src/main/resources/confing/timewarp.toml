@@ -1,0 +1,13 @@
+[general]
+rewind_seconds = 10
+cooldown_minutes = 5
+xp_cost = 0
+drop_remove_radius = 100
+
+# Auto-seed and replacement settings
+auto_seed_chance = 0.05
+auto_replace_place_chance = 0.05
+auto_seed_samples_per_chunk = 256
+
+# Automatically attempt to rewind when a player receives a lethal hit
+auto_rewind_on_fatal = true

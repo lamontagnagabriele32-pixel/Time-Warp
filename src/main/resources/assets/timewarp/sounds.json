@@ -1,0 +1,270 @@
+{
+  "timewarp.nostalgia.loop": {
+    "sounds": [
+      {
+        "name": "timewarp:nostalgia/cave_chimes",
+        "stream": false,
+        "volume": 0.4,
+        "pitch": 1.0,
+        "weight": 1
+      }
+    ]
+  },
+  "forge.forge_start": {
+    "sounds": [
+      {
+        "name": "minecraft:block.deepslate_bricks.place",
+        "type": "event",
+        "volume": 0.75,
+        "pitch": 0.82
+      }
+    ]
+  },
+  "forge.rune_activate": {
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event",
+        "volume": 0.75,
+        "pitch": 0.82
+      }
+    ]
+  },
+  "forge.energy_charge": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk.charge",
+        "type": "event",
+        "volume": 0.68,
+        "pitch": 0.74
+      }
+    ]
+  },
+  "forge.ring_rotate": {
+    "sounds": [
+      {
+        "name": "minecraft:block.lodestone.step",
+        "type": "event",
+        "volume": 0.55,
+        "pitch": 0.68
+      }
+    ]
+  },
+  "forge.core_charge": {
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.resonate",
+        "type": "event",
+        "volume": 0.75,
+        "pitch": 0.63
+      }
+    ]
+  },
+  "forge.convergence": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk_catalyst.bloom",
+        "type": "event",
+        "volume": 0.68,
+        "pitch": 0.83
+      }
+    ]
+  },
+  "forge.maximum_power": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk.charge",
+        "type": "event",
+        "volume": 0.72,
+        "pitch": 0.62
+      }
+    ]
+  },
+  "forge.temporal_pulse": {
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.resonate",
+        "type": "event",
+        "volume": 0.7,
+        "pitch": 0.86
+      }
+    ]
+  },
+  "forge.forge_complete": {
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event",
+        "volume": 0.85,
+        "pitch": 1.05
+      }
+    ]
+  },
+  "runes.rune_hum": {
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.resonate",
+        "type": "event",
+        "volume": 0.45,
+        "pitch": 0.63
+      }
+    ]
+  },
+  "runes.rune_resonance": {
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.resonate",
+        "type": "event",
+        "volume": 0.8,
+        "pitch": 0.85
+      }
+    ]
+  },
+  "gate.gate_power": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk.charge",
+        "type": "event",
+        "volume": 0.85,
+        "pitch": 0.7
+      }
+    ]
+  },
+  "gate.gate_activate": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk_catalyst.bloom",
+        "type": "event",
+        "volume": 0.75,
+        "pitch": 0.65
+      }
+    ]
+  },
+  "gate.temporal_fracture": {
+    "sounds": [
+      {
+        "name": "minecraft:ambient.cave",
+        "type": "event",
+        "volume": 0.45,
+        "pitch": 0.76
+      }
+    ]
+  },
+  "gate.gate_ambient": {
+    "sounds": [
+      {
+        "name": "minecraft:ambient.cave",
+        "type": "event",
+        "volume": 0.48,
+        "pitch": 0.82
+      }
+    ]
+  },
+  "machines.mechanical_click": {
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk_sensor.clicking",
+        "type": "event",
+        "volume": 0.6,
+        "pitch": 0.8
+      }
+    ]
+  },
+  "machines.mechanical_hum": {
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.resonate",
+        "type": "event",
+        "volume": 0.38,
+        "pitch": 0.66
+      }
+    ]
+  },
+  "machines.machine_activate": {
+    "sounds": [
+      {
+        "name": "minecraft:block.lodestone.place",
+        "type": "event",
+        "volume": 0.7,
+        "pitch": 0.9
+      }
+    ]
+  },
+  "recordings.memory_crystal_001": {
+    "sounds": [
+      {
+        "name": "timewarp:recordings/memory_crystal_001",
+        "stream": true,
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      }
+    ]
+  },
+  "recordings.memory_crystal_002": {
+    "sounds": [
+      {
+        "name": "timewarp:recordings/memory_crystal_002",
+        "stream": true,
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      }
+    ]
+  },
+  "recordings.memory_crystal_003": {
+    "sounds": [
+      {
+        "name": "timewarp:recordings/memory_crystal_003",
+        "stream": true,
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      }
+    ]
+  },
+  "recordings.memory_crystal_004": {
+    "sounds": [
+      {
+        "name": "timewarp:recordings/memory_crystal_004",
+        "stream": true,
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      }
+    ]
+  },
+  "recordings.memory_crystal_005": {
+    "sounds": [
+      {
+        "name": "timewarp:recordings/memory_crystal_005",
+        "stream": true,
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      }
+    ]
+  },
+  "recordings.memory_crystal_006": {
+    "sounds": [
+      {
+        "name": "timewarp:recordings/memory_crystal_006",
+        "stream": true,
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      }
+    ]
+  },
+  "recordings.memory_crystal_007": {
+    "sounds": [
+      {
+        "name": "timewarp:recordings/memory_crystal_007",
+        "stream": true,
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "timewarp:surface_ruin",
+  "biomes": "#timewarp:surface_ruins/settlements",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "template": "timewarp:void_village/blacksmith",
+  "max_relief": 5,
+  "entrance_floor": 0,
+  "settlement": false,
+  "module_weight": 2
+}

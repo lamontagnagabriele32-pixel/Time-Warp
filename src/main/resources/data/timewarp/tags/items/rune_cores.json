@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "timewarp:rune_core_stability",
+    "timewarp:rune_core_flow",
+    "timewarp:rune_core_echo",
+    "timewarp:rune_core_convergence"
+  ]
+}

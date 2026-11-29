@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "timewarp:void_stone"
+  },
+  "result": "timewarp:polished_void_stone",
+  "count": 1
+}

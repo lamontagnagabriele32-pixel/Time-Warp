@@ -1,0 +1,25 @@
+{
+  "layers": {
+    "humanoid": {
+      "texture": "timewarp:scarlet_robe",
+      "armor": {
+        "helmet": {
+          "durability": 900,
+          "defense": 5
+        },
+        "chestplate": {
+          "durability": 1035,
+          "defense": 10
+        },
+        "leggings": {
+          "durability": 1125,
+          "defense": 12
+        },
+        "boots": {
+          "durability": 810,
+          "defense": 5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "timewarp:surface_ruin",
+  "biomes": "#timewarp:surface_ruins/settlements",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "template": "timewarp:temporal_chamber/chamber",
+  "max_relief": 8,
+  "entrance_floor": 1,
+  "settlement": false,
+  "module_weight": 1
+}

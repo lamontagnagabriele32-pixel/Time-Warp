@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "timewarp:block/void_stone"
+    },
+    "axis=x": {
+      "model": "timewarp:block/void_stone",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "timewarp:block/void_stone",
+      "x": 90
+    }
+  }
+}

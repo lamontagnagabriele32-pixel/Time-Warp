@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VS",
+    "SV"
+  ],
+  "key": {
+    "V": {
+      "item": "timewarp:void_shard"
+    },
+    "S": {
+      "item": "timewarp:scarlet_ingot"
+    }
+  },
+  "result": {
+    "item": "timewarp:voidforged_ingot",
+    "count": 2
+  }
+}

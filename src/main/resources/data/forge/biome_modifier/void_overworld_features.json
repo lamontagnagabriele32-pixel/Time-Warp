@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "minecraft:forest",
+    "minecraft:plains",
+    "minecraft:dark_forest",
+    "minecraft:sunflower_plains"
+  ],
+  "features": [
+    "timewarp:void_stone_blob",
+    "timewarp:temporalite_ore"
+  ],
+  "step": "underground_ores"
+}

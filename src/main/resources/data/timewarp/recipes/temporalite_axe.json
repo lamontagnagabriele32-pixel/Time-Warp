@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": { "item": "timewarp:temporalite_upgrade_smithing_template" },
+  "base": { "item": "timewarp:void_axe" },
+  "addition": { "item": "timewarp:temporalite" },
+  "result": { "item": "timewarp:temporalite_axe" }
+}

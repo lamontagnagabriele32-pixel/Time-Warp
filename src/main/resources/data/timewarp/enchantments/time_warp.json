@@ -1,0 +1,22 @@
+{
+  "description": {
+    "translate": "enchantment.timewarp.time_warp"
+  },
+  "supported_items": "#timewarp:enchantable/armor",
+  "rarity": "rare",
+  "weight": 1,
+  "max_level": 5,
+  "min_cost": {
+    "base": 30,
+    "per_level_above_first": 15
+  },
+  "max_cost": {
+    "base": 80,
+    "per_level_above_first": 15
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "armor"
+  ],
+  "type": "minecraft:enchantment"
+}

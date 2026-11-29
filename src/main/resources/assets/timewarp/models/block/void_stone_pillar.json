@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "timewarp:block/void_stone_pillar",
+    "up": "timewarp:block/void_stone_pillar_top",
+    "down": "timewarp:block/void_stone_pillar_bottom",
+    "north": "timewarp:block/void_stone_pillar",
+    "south": "timewarp:block/void_stone_pillar",
+    "east": "timewarp:block/void_stone_pillar",
+    "west": "timewarp:block/void_stone_pillar"
+  }
+}

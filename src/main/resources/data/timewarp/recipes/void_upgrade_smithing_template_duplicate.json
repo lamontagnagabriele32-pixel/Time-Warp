@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VSV",
+    "STS",
+    "VSV"
+  ],
+  "key": {
+    "V": {
+      "item": "timewarp:void_shard"
+    },
+    "S": {
+      "item": "timewarp:voidforged_ingot"
+    },
+    "T": {
+      "item": "timewarp:scarlet_template"
+    }
+  },
+  "result": {
+    "item": "timewarp:void_upgrade_smithing_template",
+    "count": 2
+  }
+}

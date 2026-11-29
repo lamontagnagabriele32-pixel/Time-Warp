@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VVV",
+    "VTV",
+    "VVV"
+  ],
+  "key": {
+    "V": { "item": "timewarp:chiseled_void_deepslate" },
+    "T": { "item": "timewarp:temporalite" }
+  },
+  "result": {
+    "item": "timewarp:ancient_console_1",
+    "count": 1
+  }
+}

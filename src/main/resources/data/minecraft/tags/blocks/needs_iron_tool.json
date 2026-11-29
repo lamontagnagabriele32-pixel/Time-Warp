@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "timewarp:temporalite_ore",
+    "timewarp:void_gold_ore",
+    "timewarp:void_redstone_ore",
+    "timewarp:void_diamond_ore",
+    "timewarp:void_emerald_ore"
+  ]
+}

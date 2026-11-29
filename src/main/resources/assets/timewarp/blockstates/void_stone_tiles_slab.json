@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "timewarp:block/void_stone_tiles_slab"
+    },
+    "type=top": {
+      "model": "timewarp:block/void_stone_tiles_slab_top"
+    },
+    "type=double": {
+      "model": "timewarp:block/void_stone_tiles"
+    }
+  }
+}

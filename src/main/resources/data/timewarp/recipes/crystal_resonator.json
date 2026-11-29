@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VTV",
+    "TCT",
+    "VTV"
+  ],
+  "key": {
+    "V": {
+      "item": "timewarp:void_deepslate"
+    },
+    "T": {
+      "item": "timewarp:temporalite"
+    },
+    "C": {
+      "item": "timewarp:temporalite_block"
+    }
+  },
+  "result": {
+    "item": "timewarp:crystal_resonator",
+    "count": 1
+  }
+}

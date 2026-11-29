@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "timewarp:block/ancient_cache"
+    }
+  }
+}

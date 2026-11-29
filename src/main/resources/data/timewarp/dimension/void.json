@@ -1,0 +1,11 @@
+{
+  "type": "timewarp:void",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:overworld",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "timewarp:void_caves"
+    }
+  }
+}

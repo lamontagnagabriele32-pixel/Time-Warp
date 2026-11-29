@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "timewarp:block/temporal_gate_core"
+    }
+  }
+}

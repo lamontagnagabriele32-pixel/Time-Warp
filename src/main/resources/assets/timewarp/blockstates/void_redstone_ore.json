@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "timewarp:block/void_redstone_ore"
+    },
+    "lit=true": {
+      "model": "timewarp:block/void_redstone_ore_lit"
+    }
+  }
+}

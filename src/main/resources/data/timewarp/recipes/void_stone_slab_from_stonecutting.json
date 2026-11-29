@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "timewarp:void_stone"
+  },
+  "result": "timewarp:void_stone_slab",
+  "count": 2
+}

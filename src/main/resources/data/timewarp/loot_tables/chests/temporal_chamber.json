@@ -1,0 +1,114 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 5
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:temporalite",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:void_shard",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:temporal_rune",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:voidforged_ingot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:rune_stability",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:rune_flow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:rune_echo",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:temporal_energy_cell",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:memory_crystal_001",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:memory_crystal_002",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:memory_crystal_003",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:memory_crystal_004",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:memory_crystal_005",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:memory_crystal_006",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "timewarp:memory_crystal_007",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

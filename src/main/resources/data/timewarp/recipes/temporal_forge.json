@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VTV",
+    "CTC",
+    "VTV"
+  ],
+  "key": {
+    "V": {
+      "item": "timewarp:void_deepslate_bricks"
+    },
+    "T": {
+      "item": "timewarp:temporalite"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "item": "timewarp:temporal_forge",
+    "count": 1
+  }
+}

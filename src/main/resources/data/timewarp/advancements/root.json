@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "timewarp:temporalite"
+    },
+    "title": {
+      "translate": "advancement.timewarp.root.title"
+    },
+    "description": {
+      "translate": "advancement.timewarp.root.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "timewarp:textures/block/void_stone_bricks.png"
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ]
+}

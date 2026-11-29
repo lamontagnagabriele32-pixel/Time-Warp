@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "timewarp:void_iron_ore",
+    "timewarp:void_copper_ore",
+    "timewarp:void_lapis_ore"
+  ]
+}

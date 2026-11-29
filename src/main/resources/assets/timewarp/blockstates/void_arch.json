@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "timewarp:block/void_arch"
+    },
+    "facing=east": {
+      "model": "timewarp:block/void_arch",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "timewarp:block/void_arch",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "timewarp:block/void_arch",
+      "y": 270
+    }
+  }
+}

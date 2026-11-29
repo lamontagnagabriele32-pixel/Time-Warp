@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "timewarp:rune_core_convergence"
+    },
+    "title": {
+      "translate": "advancement.timewarp.all_runes.title"
+    },
+    "description": {
+      "translate": "advancement.timewarp.all_runes.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "timewarp:all_runes_activated"
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ],
+  "parent": "timewarp:rune_activated"
+}

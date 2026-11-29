@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VVV",
+    "VTV",
+    "VVV"
+  ],
+  "key": {
+    "V": {
+      "item": "timewarp:void_deepslate_tiles"
+    },
+    "T": {
+      "item": "timewarp:temporalite"
+    }
+  },
+  "result": {
+    "item": "timewarp:ancient_research_device",
+    "count": 1
+  }
+}

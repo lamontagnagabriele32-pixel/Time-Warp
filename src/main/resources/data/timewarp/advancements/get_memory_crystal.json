@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "item": "timewarp:memory_crystal_001"
+    },
+    "title": {
+      "translate": "advancement.timewarp.get_memory_crystal.title"
+    },
+    "description": {
+      "translate": "advancement.timewarp.get_memory_crystal.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "timewarp:memory_crystal_001",
+              "timewarp:memory_crystal_002",
+              "timewarp:memory_crystal_003",
+              "timewarp:memory_crystal_004",
+              "timewarp:memory_crystal_005",
+              "timewarp:memory_crystal_006",
+              "timewarp:memory_crystal_007"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ],
+  "parent": "timewarp:root"
+}

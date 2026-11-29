@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "timewarp:temporalite"
+    },
+    "title": {
+      "translate": "advancement.timewarp.get_temporalite.title"
+    },
+    "description": {
+      "translate": "advancement.timewarp.get_temporalite.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "timewarp:temporalite"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ],
+  "parent": "timewarp:root"
+}

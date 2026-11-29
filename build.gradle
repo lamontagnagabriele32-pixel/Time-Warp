@@ -1,0 +1,156 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'maven-publish'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+println "Java: ${System.getProperty 'java.version'}, JVM: ${System.getProperty 'java.vm.version'} (${System.getProperty 'java.vendor'}), Arch: ${System.getProperty 'os.arch'}"
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            workingDirectory project.file(providers.gradleProperty('timewarpRunDir').getOrElse('run'))
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', layout.buildDirectory.file('createSrgToMcp/output.srg').get().asFile.absolutePath
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        client {
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
+
+        server {
+            property 'forge.enabledGameTestNamespaces', mod_id
+            args '--nogui'
+        }
+
+        gameTestServer {
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
+
+        data {
+            workingDirectory project.file('run-data')
+            args '--mod', mod_id, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
+        }
+    }
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+repositories {
+    maven { url 'https://maven.terraformersmc.com/releases/' }
+    maven { url 'https://cursemaven.com' }
+
+    // Server Maven ufficiale dell'autore di PlayerAnimator
+    maven { url = "https://maven.kosmx.dev/" }
+
+    // JEI's official maven (since Dec 2023) -- needed for TimeWarpJeiPlugin's compile-only API dependency.
+    // Also hosts TerraBlender in practice, but declared explicitly below in case that changes.
+    maven { url = "https://maven.blamejared.com/" }
+}
+
+jarJar.enable()
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+
+    // Only the isolated optional bridge links against Player Animator.
+    compileOnly fg.deobf("curse.maven:playeranimator-658587:4587214")
+    if (providers.gradleProperty('timewarpWithAnimator').isPresent()) {
+        runtimeOnly fg.deobf("curse.maven:playeranimator-658587:4587214")
+    }
+
+    // JEI integration (see com.timewarp.timewarp.compat.jei): compile-only, since the
+    // mod must keep working fine with JEI absent. runtimeOnly is deliberately NOT
+    // declared here -- the person building this already has JEI in their mods folder
+    // (per their own crash report), and forcing a matching runtime copy via Gradle
+    // could conflict with whatever JEI build they're actually running. Add
+    // `runtimeOnly fg.deobf("mezz.jei:jei-${minecraft_version}-forge:${jei_version}")`
+    // here only if you want Gradle to manage that copy too.
+    compileOnly fg.deobf("mezz.jei:jei-${minecraft_version}-common-api:${jei_version}")
+    compileOnly fg.deobf("mezz.jei:jei-${minecraft_version}-forge-api:${jei_version}")
+
+    // The development GameTest runner can exercise the fallback without TerraBlender.
+    // Forge discovers the unmodified library inside the release JAR.
+    compileOnly fg.deobf("com.github.glitchfiend:TerraBlender-forge:${terrablender_version}")
+    jarJar("com.github.glitchfiend:TerraBlender-forge:${terrablender_version}") {
+        transitive = false
+        jarJar.ranged(it, "[${terrablender_version},1.20.1-4)")
+    }
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
+            forge_version: forge_version, forge_version_range: forge_version_range,
+            loader_version_range: loader_version_range,
+            mod_id: mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
+            mod_authors: mod_authors, mod_description: mod_description,
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    archiveVersion = "${mod_version}-${minecraft_version}"
+    archiveClassifier = 'dev'
+    destinationDirectory = layout.buildDirectory.dir('intermediates/jars')
+    manifest {
+        attributes([
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : mod_authors,
+                'Specification-Version'   : '1',
+                'Implementation-Title'    : project.name,
+                'Implementation-Version'  : project.version,
+                'Implementation-Vendor'   : mod_authors,
+                'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+        ])
+    }
+    finalizedBy 'reobfJar'
+}
+
+tasks.named('jarJar', Jar).configure {
+    archiveVersion = "${mod_version}-${minecraft_version}"
+    archiveClassifier = ''
+    finalizedBy 'reobfJarJar'
+}
+
+publishing {
+    publications {
+        register('mavenJava', MavenPublication) {
+            artifact tasks.named('jarJar')
+        }
+    }
+    repositories {
+        maven {
+            url "file://${project.projectDir}/mcmodsrepo"
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

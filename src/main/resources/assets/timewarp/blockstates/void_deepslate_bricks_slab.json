@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "timewarp:block/void_deepslate_bricks_slab"
+    },
+    "type=top": {
+      "model": "timewarp:block/void_deepslate_bricks_slab_top"
+    },
+    "type=double": {
+      "model": "timewarp:block/void_deepslate_bricks"
+    }
+  }
+}

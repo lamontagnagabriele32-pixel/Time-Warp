@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R R",
+    "VVV",
+    "VTV"
+  ],
+  "key": {
+    "R": {
+      "item": "timewarp:temporal_rune"
+    },
+    "V": {
+      "item": "timewarp:void_deepslate_bricks"
+    },
+    "T": {
+      "item": "timewarp:temporalite_block"
+    }
+  },
+  "result": {
+    "item": "timewarp:rune_altar",
+    "count": 1
+  }
+}

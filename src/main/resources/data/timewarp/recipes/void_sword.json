@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": { "item": "timewarp:void_upgrade_smithing_template" },
+  "base": { "item": "timewarp:scarlet_sword" },
+  "addition": { "item": "timewarp:voidforged_ingot" },
+  "result": { "item": "timewarp:void_sword" }
+}

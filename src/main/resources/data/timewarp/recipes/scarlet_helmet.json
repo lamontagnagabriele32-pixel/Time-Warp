@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "timewarp:scarlet_template"
+  },
+  "base": {
+    "item": "minecraft:netherite_helmet"
+  },
+  "addition": {
+    "item": "timewarp:scarlet_ingot"
+  },
+  "result": {
+    "item": "timewarp:scarlet_helmet"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "timewarp:surface_ruin",
+  "biomes": "#timewarp:surface_ruins/settlements",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "template": "timewarp:void_village/village_combined",
+  "max_relief": 7,
+  "entrance_floor": 0,
+  "settlement": true,
+  "module_weight": 2,
+  "compact_template": "timewarp:void_village/compact_outpost"
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "timewarp:block/void_floor_tile"
+    }
+  }
+}

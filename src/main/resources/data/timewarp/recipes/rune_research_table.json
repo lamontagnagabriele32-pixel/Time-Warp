@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VVV",
+    "VRV",
+    "VVV"
+  ],
+  "key": {
+    "V": {
+      "item": "timewarp:chiseled_void_deepslate"
+    },
+    "R": {
+      "item": "timewarp:temporal_rune"
+    }
+  },
+  "result": {
+    "item": "timewarp:rune_research_table",
+    "count": 1
+  }
+}

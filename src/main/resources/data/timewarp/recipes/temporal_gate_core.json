@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "FTE",
+    " C "
+  ],
+  "key": {
+    "S": {
+      "item": "timewarp:rune_core_stability"
+    },
+    "F": {
+      "item": "timewarp:rune_core_flow"
+    },
+    "T": {
+      "item": "timewarp:temporalite_block"
+    },
+    "E": {
+      "item": "timewarp:rune_core_echo"
+    },
+    "C": {
+      "item": "timewarp:rune_core_convergence"
+    }
+  },
+  "result": {
+    "item": "timewarp:temporal_gate_core",
+    "count": 1
+  }
+}

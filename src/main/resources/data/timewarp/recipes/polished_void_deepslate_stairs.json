@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "timewarp:polished_void_deepslate"
+    }
+  },
+  "result": {
+    "item": "timewarp:polished_void_deepslate_stairs",
+    "count": 4
+  }
+}

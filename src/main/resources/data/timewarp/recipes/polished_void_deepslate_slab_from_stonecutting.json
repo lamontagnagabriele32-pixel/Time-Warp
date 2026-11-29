@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "timewarp:polished_void_deepslate"
+  },
+  "result": "timewarp:polished_void_deepslate_slab",
+  "count": 2
+}

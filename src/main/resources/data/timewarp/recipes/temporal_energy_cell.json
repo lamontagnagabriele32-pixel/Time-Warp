@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "RTR",
+    "IRI"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone" },
+    "T": { "item": "timewarp:temporalite" }
+  },
+  "result": { "item": "timewarp:temporal_energy_cell", "count": 1 }
+}

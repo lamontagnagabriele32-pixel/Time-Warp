@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "timewarp:temporal_gate_core"
+    },
+    "title": {
+      "translate": "advancement.timewarp.gate_sealed.title"
+    },
+    "description": {
+      "translate": "advancement.timewarp.gate_sealed.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "c": {
+      "trigger": "timewarp:gate_sealed_response"
+    }
+  },
+  "requirements": [
+    [
+      "c"
+    ]
+  ],
+  "parent": "timewarp:all_runes"
+}

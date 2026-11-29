@@ -1,0 +1,25 @@
+{
+  "layers": {
+    "humanoid": {
+      "texture": "timewarp:chrono",
+      "armor": {
+        "helmet": {
+          "durability": 50,
+          "defense": 6
+        },
+        "chestplate": {
+          "durability": 50,
+          "defense": 9
+        },
+        "leggings": {
+          "durability": 50,
+          "defense": 11
+        },
+        "boots": {
+          "durability": 50,
+          "defense": 6
+        }
+      }
+    }
+  }
+}

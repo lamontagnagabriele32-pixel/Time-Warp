@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TVT",
+    "VWV",
+    "TVT"
+  ],
+  "key": {
+    "T": { "item": "timewarp:temporalite" },
+    "V": { "item": "timewarp:voidforged_ingot" },
+    "W": { "item": "timewarp:void_upgrade_smithing_template" }
+  },
+  "result": {
+    "item": "timewarp:temporalite_upgrade_smithing_template",
+    "count": 2
+  }
+}

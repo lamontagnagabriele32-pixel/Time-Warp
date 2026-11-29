@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=y": { "model": "timewarp:block/ancient_rune_pillar" },
+    "axis=x": { "model": "timewarp:block/ancient_rune_pillar", "x": 90, "y": 90 },
+    "axis=z": { "model": "timewarp:block/ancient_rune_pillar", "x": 90 }
+  }
+}
